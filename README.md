@@ -10,9 +10,9 @@ WhatsApp/Meta.
 
 ## Instalar
 
-- **Pela loja do Firefox (AMO):** a página da extensão entra aqui quando a
-  revisão da Mozilla aprovar. É o jeito mais fácil e recebe as atualizações
-  sozinho.
+- **Pela loja do Firefox (AMO):**
+  [addons.mozilla.org/firefox/addon/holo-messenger-cyberpunk-theme](https://addons.mozilla.org/firefox/addon/holo-messenger-cyberpunk-theme/).
+  É o jeito mais fácil e recebe as atualizações sozinho.
 - **Sem a loja, a partir deste repositório:** veja abaixo.
 
 Precisa do Firefox 140 ou mais novo, no computador. Funciona só em
